@@ -1,0 +1,6 @@
+{
+  "name": "Chalkboard Clash: Teachers vs. Students",
+  "description": "Stylized 3D classroom arcade fighting game and key art showcase featuring Teachers vs. Students slapstick combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
